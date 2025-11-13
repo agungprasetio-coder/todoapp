@@ -1,0 +1,28 @@
+{
+  "name": "todoapi",
+  "version": "1.0.0",
+  "description": "TODO API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest --forceExit --coverage=true",
+    "start": "node app.js"
+  },
+  "author": "Agung Adi Prasetio",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "joi": "^18.0.1",
+    "pino-http": "^11.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "jest": "^30.2.0",
+    "prettier": "^3.6.2",
+    "superagent": "^10.2.3",
+    "supertest": "^7.1.4"
+  }
+}
